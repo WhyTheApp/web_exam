@@ -1,0 +1,1096 @@
+[
+  {
+    "question": "Which of the following are accepted prefixes on some browsers for experimental CSS properties?",
+    "answers": [
+      "-webkit-",
+      "-o-",
+      "-moz-",
+      "-safari-",
+      "-chrome-"
+    ],
+    "correct": [
+      "-webkit-",
+      "-o-",
+      "-moz-"
+    ]
+  },
+  {
+    "question": "Which of the following are valid scriptlets in PHP?",
+    "answers": [
+      "<% %>",
+      "<?php></?>",
+      "<?= ?>",
+      "<? ?>",
+      "<?php ?>",
+      "<php></php>"
+    ],
+    "correct": [
+      "<?= ?>",
+      "<? ?>",
+      "<?php ?>"
+    ]
+  },
+  {
+    "question": "Which of the following words/characters are not reserved in JavaScript and can be used as variable names?",
+    "answers": [
+      "this, a, b",
+      "with, a, b",
+      "$, a, b",
+      "let, a, b"
+    ],
+    "correct": [
+      "$, a, b"
+    ]
+  },
+  {
+    "question": "To insert diacritics in an HTML document, you can use:",
+    "answers": [
+      "HTML Entities",
+      "Editors capable of saving the file in UTF-8 and specifying this character set in the head section of the HTML document",
+      "Keyboard set to Romanian language and specifying the lang=\"ro-RO\" attribute on the HTML tag"
+    ],
+    "correct": [
+      "HTML Entities",
+      "Editors capable of saving the file in UTF-8 and specifying this character set in the head section of the HTML document"
+    ]
+  },
+  {
+    "question": "To center a block-display element within another container, you use:",
+    "answers": [
+      "align: center",
+      "margin: 0 auto",
+      "align: middle",
+      "text-align: center"
+    ],
+    "correct": [
+      "margin: 0 auto"
+    ]
+  },
+  {
+    "question": "From the client, we want to save data about a person using a GET AJAX call. Which calls are correct?",
+    "answers": [
+      "$.get(\"save.php?nume=Ion&varsta=10\")",
+      "$.get(\"save.php\", { nume: 'Ion', varsta:10 })",
+      "$.get(\"save.php\", 'nume=Ion&varsta=10')"
+    ],
+    "correct": [
+      "$.get(\"save.php?nume=Ion&varsta=10\")",
+      "$.get(\"save.php\", { nume: 'Ion', varsta:10 })",
+      "$.get(\"save.php\", 'nume=Ion&varsta=10')"
+    ]
+  },
+  {
+    "question": "Can an AJAX call be made to a static resource provided by the endpoint on the server?",
+    "answers": [
+      "Only if parameters are sent",
+      "Yes, always",
+      "No, never"
+    ],
+    "correct": [
+      "Yes, always"
+    ]
+  },
+  {
+    "question": "A form that contains a file input type must:",
+    "answers": [
+      "be submitted via the GET method",
+      "be submitted via the POST method",
+      "have the accept attribute",
+      "have enctype=\"multipart/form-data\"",
+      "have the content attribute"
+    ],
+    "correct": [
+      "be submitted via the POST method",
+      "have enctype=\"multipart/form-data\""
+    ]
+  },
+  {
+    "question": "What does an HTTP response code of the form 3xx indicate?",
+    "answers": [
+      "moving the requested document to another address",
+      "an error made by the client",
+      "redirects the client to another URL",
+      "an error occurred on the server side"
+    ],
+    "correct": [
+      "moving the requested document to another address",
+      "redirects the client to another URL"
+    ]
+  },
+  {
+    "question": "What does the sequence $('li:first').addClass('patrat').addClass('deplasat').addClass('colorat'); do?",
+    "answers": [
+      "selects all lists and adds the classes to them",
+      "selects the first element of each list and adds the classes to it",
+      "selects all elements in the lists and adds the classes to them",
+      "selects the first li and adds the classes to it"
+    ],
+    "correct": [
+      "selects the first li and adds the classes to it"
+    ]
+  },
+  {
+    "question": "A PHP file can be executed:",
+    "answers": [
+      "In the command line using php.exe/php",
+      "By the browser",
+      "By the operating system's command interpreter",
+      "By a module within the web server"
+    ],
+    "correct": [
+      "In the command line using php.exe/php",
+      "By a module within the web server"
+    ]
+  },
+  {
+    "question": "What does the sequence $(':not(p)').addClass('patrat').addClass('colorat'); do?",
+    "answers": [
+      "selects all elements except paragraphs and adds classes to them",
+      "selects all elements that have the patrat and colorat classes except paragraphs",
+      "selects all elements except paragraphs that have the patrat and colorat classes",
+      "selects all paragraphs that have the patrat and colorat classes"
+    ],
+    "correct": [
+      "selects all elements except paragraphs and adds classes to them"
+    ]
+  },
+  {
+    "question": "How can the value of two variables $a and $b be swapped in PHP?",
+    "answers": [
+      "list($a, $b) = ($b, $a);",
+      "array($a, $b) = ($b, $a);",
+      "$a = $b; $b = $a;",
+      "array($a, $b) = [$b, $a];",
+      "list($a, $b) = [$b, $a];",
+      "list($a, $b) = array($b, $a);"
+    ],
+    "correct": [
+      "list($a, $b) = [$b, $a];",
+      "list($a, $b) = array($b, $a);"
+    ]
+  },
+  {
+    "question": "What is meant by global scope in JavaScript?",
+    "answers": [
+      "the window object",
+      "the document object",
+      "the this variable",
+      "the immediate outer scope"
+    ],
+    "correct": [
+      "the window object"
+    ]
+  },
+  {
+    "question": "What is the correct way to use the img tag in XHTML?",
+    "answers": [
+      "<img> poza.jpg </img>",
+      "<img src=\"poza.jpg\"/>",
+      "<img src=\"poza.jpg\"></img>",
+      "<img src=\"poza.jpg\">"
+    ],
+    "correct": [
+      "<img src=\"poza.jpg\"/>"
+    ]
+  },
+  {
+    "question": "Which statements about the HTTP POST method are true?",
+    "answers": [
+      "must be used for video input",
+      "is recommended for a form with password input",
+      "must be used for a form with file input"
+    ],
+    "correct": [
+      "is recommended for a form with password input",
+      "must be used for a form with file input"
+    ]
+  },
+  {
+    "question": "Relative positioning is used for:",
+    "answers": [
+      "moving an element relative to its normal position",
+      "positioning an element relative to the document",
+      "positioning an element relative to the browser window",
+      "a parent container that has absolute positioned child elements"
+    ],
+    "correct": [
+      "moving an element relative to its normal position",
+      "a parent container that has absolute positioned child elements"
+    ]
+  },
+  {
+    "question": "Depending on the context, $(this) in jQuery can be used to:",
+    "answers": [
+      "return the underlying JavaScript object",
+      "build a jQuery wrapper around the document",
+      "build a jQuery wrapper around the window object",
+      "build a jQuery wrapper around the object on which an event is called"
+    ],
+    "correct": [
+      "build a jQuery wrapper around the window object",
+      "build a jQuery wrapper around the object on which an event is called"
+    ]
+  },
+  {
+    "question": "Under what conditions is the send method on an AJAX object always called with the empty string parameter?",
+    "answers": [
+      "If the AJAX request is made via GET",
+      "If the AJAX request is made via HTTP",
+      "The send method cannot be called with the empty string parameter"
+    ],
+    "correct": [
+      "If the AJAX request is made via GET"
+    ]
+  },
+  {
+    "question": "Which jQuery methods use AJAX?",
+    "answers": [
+      "$.ajax, $.get, load",
+      "$.post, $.request, load",
+      "$.ajax, $.get, $.post, $.request",
+      "$.get, load, unload"
+    ],
+    "correct": [
+      "$.ajax, $.get, load"
+    ]
+  },
+  {
+    "question": "JavaScript injections are due to:",
+    "answers": [
+      "using HTTP instead of HTTPS",
+      "insufficient validation in JavaScript",
+      "browser bugs",
+      "insufficient server-side validation"
+    ],
+    "correct": [
+      "insufficient server-side validation"
+    ]
+  },
+  {
+    "question": "How do you correctly declare an array in JavaScript?",
+    "answers": [
+      "var studenti = [\"Mihai\", \"Cristina\", \"Paula\", \"Dan\"]",
+      "var studenti = (\"Mihai\", \"Cristina\", \"Paula\", \"Dan\")",
+      "var studenti = \"Mihai\", \"Cristina\", \"Paula\", \"Dan\"",
+      "var studenti = {\"Mihai\", \"Cristina\", \"Paula\", \"Dan\"}"
+    ],
+    "correct": [
+      "var studenti = [\"Mihai\", \"Cristina\", \"Paula\", \"Dan\"]"
+    ]
+  },
+  {
+    "question": "What does the session_start() function do in PHP?",
+    "answers": [
+      "for a new session it generates a session cookie",
+      "always initializes a new session",
+      "starts the existing session and sends the client the cookie via the Cookie header",
+      "for an old session it identifies the session by the cookie and populates $_SESSION"
+    ],
+    "correct": [
+      "for a new session it generates a session cookie",
+      "for an old session it identifies the session by the cookie and populates $_SESSION"
+    ]
+  },
+  {
+    "question": "Where can JavaScript code be inserted in HTML?",
+    "answers": [
+      "only in head",
+      "only in body",
+      "in both head and body"
+    ],
+    "correct": [
+      "in both head and body"
+    ]
+  },
+  {
+    "question": "Which statements about a web server are true?",
+    "answers": [
+      "can be configured to accept HTTP on port 443",
+      "can be configured to accept requests via file:// URL",
+      "by default HTTP is on 80 and HTTPS on 443"
+    ],
+    "correct": [
+      "can be configured to accept HTTP on port 443",
+      "by default HTTP is on 80 and HTTPS on 443"
+    ]
+  },
+  {
+    "question": "Which statements about readonly and disabled are true?",
+    "answers": [
+      "the readonly value is sent on submit, disabled is not",
+      "readonly can be modified from JavaScript, disabled cannot",
+      "readonly and disabled mean the same thing"
+    ],
+    "correct": [
+      "the readonly value is sent on submit, disabled is not"
+    ]
+  },
+  {
+    "question": "Arrange from the simplest to the most configurable jQuery AJAX function:",
+    "answers": [
+      "$.get, load, $.post",
+      "$.ajax, load, $.get",
+      "load, $.get, $.ajax",
+      "$.post, load, $.ajax"
+    ],
+    "correct": [
+      "load, $.get, $.ajax"
+    ]
+  },
+  {
+    "question": "Which HTTP method does not involve sending content after headers in an HTTP response?",
+    "answers": [
+      "GET",
+      "PUT",
+      "POST",
+      "HEAD"
+    ],
+    "correct": [
+      "HEAD"
+    ]
+  },
+  {
+    "question": "Which HTML tags are deprecated in HTML5?",
+    "answers": [
+      "b",
+      "body",
+      "font",
+      "center"
+    ],
+    "correct": [
+      "font",
+      "center"
+    ]
+  },
+  {
+    "question": "How do you correctly insert an external JavaScript file test.js?",
+    "answers": [
+      "<script src=\"test.js\"></script>",
+      "<script href=\"test.js\">",
+      "<script src=\"test.js\">",
+      "<script name=\"test.js\"></script>"
+    ],
+    "correct": [
+      "<script src=\"test.js\"></script>"
+    ]
+  },
+  {
+    "question": "Which categories of applications can use DOCTYPE?",
+    "answers": [
+      "Web servers",
+      "Editors and IDE environments",
+      "Search engines",
+      "Browsers"
+    ],
+    "correct": [
+      "Editors and IDE environments",
+      "Browsers"
+    ]
+  },
+  {
+    "question": "How are two strings $a and $b concatenated in PHP?",
+    "answers": [
+      "$s = \"$a$b\";",
+      "$s = $a . $b;",
+      "$s = '$a$b';",
+      "$s = $a + $b;"
+    ],
+    "correct": [
+      "$s = \"$a$b\";",
+      "$s = $a . $b;"
+    ]
+  },
+  {
+    "question": "To check the success of an AJAX call, the following must be true:",
+    "answers": [
+      "readyState must be 4 and status 100",
+      "readyState must be 0 and status 100",
+      "readyState must be 4 and status 200",
+      "readyState must be 1 and status 200"
+    ],
+    "correct": [
+      "readyState must be 4 and status 200"
+    ]
+  },
+  {
+    "question": "Which elements all have a default display of block?",
+    "answers": [
+      "div, p, ul, ol, h1",
+      "ul, ol, p, table, input",
+      "ul, ol, p, img, div",
+      "input, div, p, form"
+    ],
+    "correct": [
+      "div, p, ul, ol, h1"
+    ]
+  },
+  {
+    "question": "Which declaration is correct for defining the $fructe array in PHP?",
+    "answers": [
+      "$fructe=array(\"struguri\", \"mere\", \"pere\");",
+      "$fructe=(\"struguri\", \"mere\", \"pere\");",
+      "$fructe=\"struguri\", \"mere\", \"pere\";",
+      "$fructe={\"struguri\", \"mere\", \"pere\"};",
+      "$fructe=array[\"struguri\", \"mere\", \"pere\"];"
+    ],
+    "correct": [
+      "$fructe=array(\"struguri\", \"mere\", \"pere\");"
+    ]
+  },
+  {
+    "question": "Which header is mandatory for HTTP/1.1?",
+    "answers": [
+      "Content-Type",
+      "Host",
+      "User-Agent",
+      "Cookie"
+    ],
+    "correct": [
+      "Host"
+    ]
+  },
+  {
+    "question": "For an ordered list with Greek letters, which CSS property is used?",
+    "answers": [
+      "list-style-type: lower-greek",
+      "list-type: lower-greek",
+      "list: lower-greek"
+    ],
+    "correct": [
+      "list-style-type: lower-greek"
+    ]
+  },
+  {
+    "question": "Which statements about jQuery visibility filters are true?",
+    "answers": [
+      "The :hidden selector selects elements that occupy space",
+      "The :visible selector selects elements with visibility:hidden and opacity:0",
+      "The :visible selector selects all elements that occupy space",
+      "The :hidden selector selects all hidden elements",
+      "The :visible selector selects elements with display:none"
+    ],
+    "correct": [
+      "The :visible selector selects elements with visibility:hidden and opacity:0",
+      "The :visible selector selects all elements that occupy space",
+      "The :hidden selector selects all hidden elements"
+    ]
+  },
+  {
+    "question": "Where can the header function be used in PHP?",
+    "answers": [
+      "in the first scriptlet and only if no previous content was sent",
+      "in the generated HTML section",
+      "in any scriptlet"
+    ],
+    "correct": [
+      "in the first scriptlet and only if no previous content was sent"
+    ]
+  },
+  {
+    "question": "Which elements have a default display of inline?",
+    "answers": [
+      "a, span, b, i, li",
+      "img, span, b, i, a",
+      "p, a, b, i, span",
+      "b, i, li, span, img"
+    ],
+    "correct": [
+      "img, span, b, i, a"
+    ]
+  },
+  {
+    "question": "Which statements about CSS style priority are true?",
+    "answers": [
+      "internal styles always have priority over external ones",
+      "a class definition overrides a tag definition",
+      "an inline style overrides a style applied by an id selector"
+    ],
+    "correct": [
+      "a class definition overrides a tag definition",
+      "an inline style overrides a style applied by an id selector"
+    ]
+  },
+  {
+    "question": "What positioning makes sense between a parent and a child?",
+    "answers": [
+      "absolute child in relative parent",
+      "relative child in virtual parent",
+      "flex child in relative parent",
+      "fixed child in relative parent"
+    ],
+    "correct": [
+      "absolute child in relative parent"
+    ]
+  },
+  {
+    "question": "Which information about the <title> tag is true?",
+    "answers": [
+      "is used by search engines",
+      "is optional",
+      "is displayed in the title bar or bookmarks",
+      "there is no title tag"
+    ],
+    "correct": [
+      "is used by search engines",
+      "is displayed in the title bar or bookmarks"
+    ]
+  },
+  {
+    "question": "Which statements about a URL accessed via POST are true?",
+    "answers": [
+      "refresh requires confirmation",
+      "can be bookmarked with parameters",
+      "can be shared with POST parameters"
+    ],
+    "correct": [
+      "refresh requires confirmation"
+    ]
+  },
+  {
+    "question": "Which of the following are specifications of some methods in the jQuery API?",
+    "answers": [
+      "they can be Setters and Getters",
+      "they can be called on the DOM object and on the wrapper",
+      "they return a reference to the object on which they were called",
+      "they can be called synchronously and asynchronously"
+    ],
+    "correct": [
+      "they can be Setters and Getters",
+      "they return a reference to the object on which they were called",
+      "they can be called synchronously and asynchronously"
+    ]
+  },
+  {
+    "question": "The onreadystatechange function is called:",
+    "answers": [
+      "when the AJAX object changes its state",
+      "possibly also when the response continues to arrive from the server",
+      "when the server changes the response code"
+    ],
+    "correct": [
+      "when the AJAX object changes its state",
+      "possibly also when the response continues to arrive from the server"
+    ]
+  },
+  {
+    "question": "Which jQuery expressions can be used interchangeably?",
+    "answers": [
+      "$ and jQuery",
+      "$(\"#myelem\")[0] and document.getElementById(\"myelem\")",
+      "$(\"#myelem\") and $(document.getElementById(\"myelem\"))",
+      "$(document.myelem) and $(document.getElementById(\"myelem\"))"
+    ],
+    "correct": [
+      "$ and jQuery",
+      "$(\"#myelem\")[0] and document.getElementById(\"myelem\")",
+      "$(\"#myelem\") and $(document.getElementById(\"myelem\"))"
+    ]
+  },
+  {
+    "question": "What does $('ul:has(li)').addClass('patrat').addClass('deplasat').addClass('colorat'); do?",
+    "answers": [
+      "selects all elements from lists",
+      "selects unordered lists that have at least one li",
+      "selects all lists that have at least one element",
+      "selects ordered lists that have at least one element"
+    ],
+    "correct": [
+      "selects unordered lists that have at least one li"
+    ]
+  },
+  {
+    "question": "The response received through an AJAX call can be:",
+    "answers": [
+      "a text file",
+      "a JSON file",
+      "an XML file",
+      "a JavaScript file"
+    ],
+    "correct": [
+      "a text file",
+      "a JSON file",
+      "an XML file",
+      "a JavaScript file"
+    ]
+  },
+  {
+    "question": "How do you display a message in a modal window in JavaScript?",
+    "answers": [
+      "modalMessage(\"Mesaj\")",
+      "alert(\"Mesaj\")",
+      "modalBox(\"Mesaj\")",
+      "alertBox(\"Mesaj\")"
+    ],
+    "correct": [
+      "alert(\"Mesaj\")"
+    ]
+  },
+  {
+    "question": "A variable x with the value 7 can be declared in JavaScript like this:",
+    "answers": [
+      "var x = 7",
+      "var x:= 7",
+      "x = new Number(7)",
+      "let x = 7",
+      "x = 7"
+    ],
+    "correct": [
+      "var x = 7",
+      "x = new Number(7)",
+      "let x = 7",
+      "x = 7"
+    ]
+  },
+  {
+    "question": "In which HTML element is the JavaScript code placed?",
+    "answers": [
+      "<javascript>",
+      "<script>",
+      "<js>"
+    ],
+    "correct": [
+      "<script>"
+    ]
+  },
+  {
+    "question": "Which tag is used to define internal CSS styles?",
+    "answers": [
+      "style",
+      "css",
+      "class",
+      "script"
+    ],
+    "correct": [
+      "style"
+    ]
+  },
+  {
+    "question": "Connecting to a database in a Java web application is recommended to be done:",
+    "answers": [
+      "on every request in doGet/doPost",
+      "upon initialization of the web application/context",
+      "when the container starts, a single connection for all applications"
+    ],
+    "correct": [
+      "upon initialization of the web application/context"
+    ]
+  },
+  {
+    "question": "Configuration parameters of a Java web application are retrieved in the method:",
+    "answers": [
+      "contextInitialized()",
+      "applicationCreated()",
+      "init()"
+    ],
+    "correct": [
+      "contextInitialized()"
+    ]
+  },
+  {
+    "question": "An embedded database in a Java web application is recommended to be stored:",
+    "answers": [
+      "anywhere in the file system but not in the application directory",
+      "in the app/databases/ folder",
+      "in the WEB-INF folder"
+    ],
+    "correct": [
+      "in the WEB-INF folder"
+    ]
+  },
+  {
+    "question": "How can a session cookie be stolen?",
+    "answers": [
+      "through lack of session invalidation and continued navigation on a malicious site",
+      "through JavaScript code injected by an attacker",
+      "by intercepting data in the absence of a secure connection"
+    ],
+    "correct": [
+      "through lack of session invalidation and continued navigation on a malicious site",
+      "through JavaScript code injected by an attacker",
+      "by intercepting data in the absence of a secure connection"
+    ]
+  },
+  {
+    "question": "To prevent SQL injections in PHP 7, it is recommended to:",
+    "answers": [
+      "remove quotes and apostrophes",
+      "use mysql_real_escape_string",
+      "use prepared statements"
+    ],
+    "correct": [
+      "use prepared statements"
+    ]
+  },
+  {
+    "question": "What are properties of an XMLHttpRequest object?",
+    "answers": [
+      "readyState, response, responseText, status",
+      "state, request, response, status",
+      "readyState, request, response, status"
+    ],
+    "correct": [
+      "readyState, response, responseText, status"
+    ]
+  },
+  {
+    "question": "In how many instances is a servlet instantiated?",
+    "answers": [
+      "in a single instance",
+      "in none",
+      "a separate instance for every request"
+    ],
+    "correct": [
+      "in a single instance"
+    ]
+  },
+  {
+    "question": "What are measures for avoiding SQL injections?",
+    "answers": [
+      "disabling the execution of SQL code by the browser",
+      "rigorous backend validations and ORMs",
+      "rigorous validations only in the browser",
+      "prepared statements on the backend"
+    ],
+    "correct": [
+      "rigorous backend validations and ORMs",
+      "prepared statements on the backend"
+    ]
+  },
+  {
+    "question": "Which statements about jQuery plugins are true?",
+    "answers": [
+      "some allow porting code across different browsers",
+      "they extend the standard jQuery API",
+      "some allow loading the library from CDNs",
+      "they allow running jQuery code independently"
+    ],
+    "correct": [
+      "they extend the standard jQuery API",
+      "some allow loading the library from CDNs"
+    ]
+  },
+  {
+    "question": "A session in a Java web application ends with:",
+    "answers": [
+      "session.destroy()",
+      "session.close()",
+      "session.invalidate()"
+    ],
+    "correct": [
+      "session.invalidate()"
+    ]
+  },
+  {
+    "question": "A server responds with 404 Not Found. Which statement is true?",
+    "answers": [
+      "the server can still return HTML content",
+      "the server can no longer return anything",
+      "the browser responds with 200 OK"
+    ],
+    "correct": [
+      "the server can still return HTML content"
+    ]
+  },
+  {
+    "question": "What are the similarities and differences between id and name?",
+    "answers": [
+      "any tag accepts id, not all accept name",
+      "two elements can have the same name, but not the same id",
+      "name can be used for reference in CSS/JavaScript",
+      "id is used for reference in CSS/JavaScript"
+    ],
+    "correct": [
+      "any tag accepts id, not all accept name",
+      "two elements can have the same name, but not the same id",
+      "name can be used for reference in CSS/JavaScript",
+      "id is used for reference in CSS/JavaScript"
+    ]
+  },
+  {
+    "question": "What event is generated on a mouse click?",
+    "answers": [
+      "onclick",
+      "ondoubleclick",
+      "onmouseover",
+      "onmouseclick"
+    ],
+    "correct": [
+      "onclick"
+    ]
+  },
+  {
+    "question": "What are measures for avoiding XSS vulnerabilities?",
+    "answers": [
+      "rigorous validations only in the browser",
+      "established JavaScript libraries in the browser",
+      "replacing certain characters with HTML entities",
+      "disabling the browser's ability to run JavaScript"
+    ],
+    "correct": [
+      "replacing certain characters with HTML entities"
+    ]
+  },
+  {
+    "question": "How are comments inserted into a PHP scriptlet?",
+    "answers": [
+      "//",
+      "<!-- -->",
+      "/* ... */",
+      "#"
+    ],
+    "correct": [
+      "//",
+      "/* ... */",
+      "#"
+    ]
+  },
+  {
+    "question": "Which CSS syntaxes are correct?",
+    "answers": [
+      "body:color=red",
+      "{body: color=red}",
+      "body{color:#abc}",
+      "{body; color:blue}",
+      "body{color:yellow}"
+    ],
+    "correct": [
+      "body{color:#abc}",
+      "body{color:yellow}"
+    ]
+  },
+  {
+    "question": "Can a back-end URL be invoked via both GET and POST?",
+    "answers": [
+      "only if the data is the same",
+      "Yes",
+      "No"
+    ],
+    "correct": [
+      "Yes"
+    ]
+  },
+  {
+    "question": "An AJAX call is in state 2 if:",
+    "answers": [
+      "receive was called, but not send",
+      "send and receive were called before close",
+      "open was called but not send",
+      "send was called but the response has not yet arrived"
+    ],
+    "correct": [
+      "send was called but the response has not yet arrived"
+    ]
+  },
+  {
+    "question": "Is #RRAABB a valid color code?",
+    "answers": [
+      "Yes",
+      "No"
+    ],
+    "correct": [
+      "No"
+    ]
+  },
+  {
+    "question": "What does the code var content = $('li').html(); $('li').append('<em> ' + content + '</em>'); do?",
+    "answers": [
+      "inserts the content of the first list item after each list item",
+      "inserts content after the first list item",
+      "inserts the content of the first list item before each list item",
+      "the content from the first li will be written in italic",
+      "the content from all li elements will be written in italic"
+    ],
+    "correct": [
+      "inserts the content of the first list item after each list item"
+    ]
+  },
+  {
+    "question": "Which jQuery expressions can be used interchangeably for document ready?",
+    "answers": [
+      "$(selector).each(function() {}) and $(selector.each).function() {}",
+      "$(ready(function() {})) and $(document).ready(function() {})",
+      "$(function() {}) and $(document).ready(function() {})"
+    ],
+    "correct": [
+      "$(function() {}) and $(document).ready(function() {})"
+    ]
+  },
+  {
+    "question": "What does the following CSS selector select?\nh2:hover { ... }",
+    "answers": [
+      "it selects all the \"h2\" elements when the user double clicks them",
+      "it selects all the \"h2\" elements when the user clicks them",
+      "it selects all the \"h2\" elements when the mouse goes over them",
+      "it selects all the \"h2\" elements when the user right-clicks them"
+    ],
+    "correct": [
+      "it selects all the \"h2\" elements when the mouse goes over them"
+    ]
+  },
+  {
+    "question": "What does the following CSS selector select?\ndiv[data-type^=\"content\"] { ... }",
+    "answers": [
+      "it selects all the \"div\" elements that have the attribute \"data-type\" whose value contains \"content\"",
+      "it selects all the \"div\" elements that have the attribute \"data-type\" whose value starts with \"content\"",
+      "it selects all the \"div\" elements that have the attribute \"data-type\" whose value does not contain \"content\"",
+      "it selects all the \"div\" elements that have the attribute \"data-type\" whose value ends with \"content\""
+    ],
+    "correct": [
+      "it selects all the \"div\" elements that have the attribute \"data-type\" whose value starts with \"content\""
+    ]
+  },
+  {
+    "question": "What does the following CSS selector select?\ndiv[data-type*=\"content\"] { ... }",
+    "answers": [
+      "it selects all the \"div\" elements that have the attribute \"data-type\" which contains the value \"content\"",
+      "it selects all the \"div\" elements that have the attribute \"data-type\" with its value ending with \"content\"",
+      "it selects all the \"div\" elements that have the attribute \"data-type\" with its value starting with \"content\"",
+      "it selects all the \"div\" elements that have the attribute \"data-type\" which does not contain the value \"content\""
+    ],
+    "correct": [
+      "it selects all the \"div\" elements that have the attribute \"data-type\" which contains the value \"content\""
+    ]
+  },
+  {
+    "question": "Which html tag is used for creating a text area?",
+    "answers": [
+      "<textarea>",
+      "<select>",
+      "<listbox>",
+      "<input type=\"textarea\">"
+    ],
+    "correct": [
+      "<textarea>"
+    ]
+  },
+  {
+    "question": "How can you change the style of an element using JavaScript?",
+    "answers": [
+      "document.getElementById(\"myDiv\").style.className = \"myClass\";",
+      "document.getElementById(\"myDiv\").fontSize = \"10\";",
+      "document.getElementById(\"myDiv\").className = \"myClass\";",
+      "document.getElementById(\"myDiv\").style.fontSize = \"10\";"
+    ],
+    "correct": [
+      "document.getElementById(\"myDiv\").className = \"myClass\";",
+      "document.getElementById(\"myDiv\").style.fontSize = \"10\";"
+    ]
+  },
+  {
+    "question": "How can you remove a value from an array in PHP?",
+    "answers": [
+      "you cannot remove a value from an array in PHP",
+      "remove($v[3])",
+      "delete($v[3])",
+      "unset($v[3])"
+    ],
+    "correct": [
+      "unset($v[3])"
+    ]
+  },
+  {
+    "question": "How can we set the content of all <h3> elements to \"New Content\" in jQuery?",
+    "answers": [
+      "$(\"#h3\").html(\"New Content\");",
+      "$(\"h3\").innerHTML(\"New Content\");",
+      "$(\"h3\").html(\"New Content\");",
+      "$(\".h3\").html(\"New Content\");"
+    ],
+    "correct": [
+      "$(\"h3\").html(\"New Content\");"
+    ]
+  },
+  {
+    "question": "If we have two arrays in PHP, $a and $b, how can we check if they have the same keys and values?",
+    "answers": [
+      "if ($a.equals($b)) {...}",
+      "if ($a equals $b) {...}",
+      "if ($a = $b) {...}",
+      "if ($a == $b) {...}"
+    ],
+    "correct": [
+      "if ($a == $b) {...}"
+    ]
+  },
+  {
+    "question": "Which of the following statements are true?",
+    "answers": [
+      "Internal style definitions take precedence over external ones",
+      "A style definition applied to a class takes precedence over a tag selector",
+      "An inline style overrides an id-based selector"
+    ],
+    "correct": [
+      "A style definition applied to a class takes precedence over a tag selector",
+      "An inline style overrides an id-based selector"
+    ]
+  },
+  {
+    "question": "To redirect the browser to a new URL, the server can:",
+    "answers": [
+      "Response 1xx + Location header",
+      "HTML link + JavaScript simulated click",
+      "backend include",
+      "window.location = \"url\""
+    ],
+    "correct": [
+      "HTML link + JavaScript simulated click",
+      "window.location = \"url\""
+    ]
+  },
+  {
+    "question": "What does the HTTP code 404 mean?",
+    "answers": [
+      "The resource was not found"
+    ],
+    "correct": [
+      "The resource was not found"
+    ]
+  },
+  {
+    "question": "The onreadystatechange function is called:",
+    "answers": [
+      "When the AJAX object changes its state",
+      "It can be called as the response continues to arrive",
+      "Only when status=200"
+    ],
+    "correct": [
+      "When the AJAX object changes its state",
+      "It can be called as the response continues to arrive"
+    ]
+  },
+  {
+    "question": "What does return do in PHP?",
+    "answers": [
+      "Terminates the current script and returns control to the calling script",
+      "Sends full response to client",
+      "Sends a response to client",
+      "Terminates the execution of a function"
+    ],
+    "correct": [
+      "Terminates the current script and returns control to the calling script",
+      "Terminates the execution of a function"
+    ]
+  },
+  {
+    "question": "The role of the <th> element in an HTML table:",
+    "answers": [
+      "Centers and boldens text",
+      "Defines a header cell",
+      "Defines a new row"
+    ],
+    "correct": [
+      "Defines a header cell"
+    ]
+  },
+  {
+    "question": "What does json_encode() do in PHP?",
+    "answers": [
+      "Transforms data into JSON",
+      "Transforms data into XML",
+      "Encodes HTML characters"
+    ],
+    "correct": [
+      "Transforms data into JSON"
+    ]
+  }
+]
